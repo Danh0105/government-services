@@ -43,12 +43,15 @@ import { RestaurantPage } from "./Restaurant";
 import BusinessDetailPage from "./Businesses/BusinessDetailPage";
 import { TransportPage } from "./Transports";
 import PrivacyPolicyPage from "./Profile/PrivacyPolicyPage";
+import { SkillTripXPage, ServicesPage } from "./SkillTripX";
 
 const Routes: React.FC = () => (
     <ZMPRouter>
         <AnimationRoutes>
-            <Route path="/" element={<HomePage />} />
-            <Route path="/index.html" element={<HomePage />} />
+            <Route path="/" element={<SkillTripXPage />} />
+            <Route path="/index.html" element={<SkillTripXPage />} />
+            <Route path="/services" element={<ServicesPage />} />
+            <Route path="/hanh-chinh-cong" element={<HomePage />} />
             <Route path="/news" element={<NewsPage />} />
             <Route path="/news/:id" element={<NewsDetailPage />} />
             <Route path="/notifications" element={<NotificationsPage />} />
