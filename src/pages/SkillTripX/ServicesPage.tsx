@@ -25,7 +25,7 @@ const services: ServiceApp[] = [
         description:
             "Dịch vụ công trực tuyến, tra cứu hồ sơ, phản ánh, đặt lịch hẹn",
         icon: GOVERNMENT,
-        path: "/hanh-chinh-cong",
+        path: "/chon-xa-phuong",
         color: "#0057a0",
         badge: "HOT",
     },

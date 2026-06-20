@@ -36,7 +36,7 @@ const apps: AppItem[] = [
         id: "hanh-chinh-cong",
         label: "Hành chính công",
         icon: GOVERNMENT,
-        path: "/hanh-chinh-cong",
+        path: "/chon-xa-phuong",
         color: "#0057a0",
         badge: "HOT",
         category: "Dịch vụ công",
